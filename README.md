@@ -1,4 +1,4 @@
-n# Weather App
+# Weather App
 
 Type a city and see the current weather plus a 5-day forecast. Built with plain HTML, CSS and JavaScript.
 
