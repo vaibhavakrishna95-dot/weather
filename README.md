@@ -2,7 +2,7 @@
 
 Type a city and see the current weather plus a 5-day forecast. Built with plain HTML, CSS and JavaScript.
 
-##g Features
+## Features
 - City search (geocoding included)
 - Current temperature, feels-like, humidity and wind
 - 5-day forecast with highs and lows
