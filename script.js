@@ -1,4 +1,4 @@
-g// Uses Open-Meteo: free, no API key needed.
+// Uses Open-Meteo: free, no API key needed.
 const GEO = "https://geocoding-api.open-meteo.com/v1/search";
 const API = "https://api.open-meteo.com/v1/forecast";
 const KEY = "weather-last-v1";
